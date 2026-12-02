@@ -1,0 +1,12 @@
+{
+  "name": "truco-paulista",
+  "version": "1.0.0",
+  "description": "Truco Paulista para quatro jogadores (hot-seat) com motor de regras isolado da interface",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes http-server . -p 8080 -c-1",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=19" },
+  "license": "MIT"
+}
