@@ -1,4 +1,11 @@
-# Truco Paulista
+# Desafio Truco Paulista
+
+Desafio do Sistema de Truco Paulista da matéria **Análise e Projeto de Sistemas**.
+
+**Feito por:**
+* João Pedro Mendes (RA: 138955)
+* Anderson Henrique (RA: 144069)
+
 
 Implementação jogável do Truco Paulista para quatro jogadores (duas duplas) no mesmo dispositivo, conforme a Especificação de Requisitos (RN, RF, RNF, UC e DEC).
 
